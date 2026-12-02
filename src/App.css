@@ -1,0 +1,311 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #090b10;
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.website {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background: #10131b !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.navbar-content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #e2c16b;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.nav-links button {
+  font-weight: 600;
+  margin-left: 12px;
+}
+
+.nav-links button:hover {
+  color: #d7b45b;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 580px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 70px 10%;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5, 7, 12, 0.95),
+      rgba(5, 7, 12, 0.35)
+    ),
+    url("https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=1800")
+    center/cover;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+}
+
+.hero-label {
+  color: #d8b85c;
+  font-size: 13px;
+  letter-spacing: 5px;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-size: clamp(55px, 8vw, 100px);
+  font-weight: 900;
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: #d8b85c;
+}
+
+.hero p {
+  color: #c5c5c5;
+  font-size: 16px;
+  margin-bottom: 35px;
+  line-height: 1.8;
+}
+
+.hero-button {
+  display: inline-block;
+  text-decoration: none;
+  background: #d5b45b;
+  color: #111;
+  padding: 15px 28px;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.hero-button:hover {
+  background: white;
+  transform: translateY(-4px);
+}
+
+/* PLAYER SECTION */
+
+.squad-section {
+  padding: 100px 7%;
+  background: #0c0f16;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.section-heading span {
+  color: #d5b45b;
+  font-size: 12px;
+  letter-spacing: 5px;
+  font-weight: 800;
+}
+
+.section-heading h2 {
+  font-size: clamp(28px, 5vw, 45px);
+  margin: 15px 0;
+  font-weight: 900;
+}
+
+.section-heading p {
+  color: #999;
+  font-size: 14px;
+}
+
+.players-grid {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 35px;
+}
+
+/* PLAYER CARDS */
+
+.player-card {
+  cursor: pointer;
+}
+
+.player-card:hover {
+  transform: translateY(-12px) scale(1.03);
+}
+
+.card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 12px;
+  position: relative;
+  z-index: 2;
+}
+
+.rating {
+  font-size: 38px !important;
+  font-weight: 900 !important;
+}
+
+.position {
+  font-size: 15px !important;
+  font-weight: 800 !important;
+}
+
+.shirt-number {
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  margin-top: 5px !important;
+}
+
+.player-photo {
+  width: 100%;
+  height: 155px;
+  object-fit: contain !important;
+  object-position: center bottom;
+  margin-top: -5px;
+}
+
+.player-content {
+  text-align: center;
+}
+
+.player-name {
+  font-weight: 900 !important;
+  font-size: 19px !important;
+  margin-bottom: 8px !important;
+  text-transform: uppercase;
+}
+
+.team-chip {
+  background: #725a25 !important;
+  color: white !important;
+  margin-bottom: 15px !important;
+}
+
+.player-information {
+  border-top: 1px solid rgba(80, 55, 10, 0.4);
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  text-align: left;
+  font-size: 12px;
+}
+
+/* ABOUT */
+
+.about-section {
+  padding: 85px 20px;
+  text-align: center;
+  background: #131722;
+}
+
+.about-section h2 {
+  font-size: 35px;
+  color: #d5b45b;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  max-width: 600px;
+  margin: auto;
+  color: #aaa;
+  line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  background: #080a0f;
+  border-top: 1px solid #292929;
+}
+
+footer h3 {
+  color: #d5b45b;
+  letter-spacing: 4px;
+  margin-bottom: 12px;
+}
+
+footer p {
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+footer small {
+  color: #777;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+  .hero {
+    min-height: 450px;
+    padding: 50px 7%;
+  }
+
+  .nav-links button {
+    font-size: 11px;
+    margin-left: 0;
+    min-width: auto;
+  }
+
+  .brand {
+    font-size: 12px;
+    gap: 5px;
+  }
+
+  .squad-section {
+    padding: 65px 15px;
+  }
+
+  .players-grid {
+    gap: 25px;
+  }
+
+  .player-card {
+    width: 230px !important;
+  }
+
+  .about-section h2 {
+    font-size: 25px;
+  }
+
+}
